@@ -1,16 +1,16 @@
-create table post(
+create table airline.post(
     id_post  int generated always as identity ,
     name_post varchar not null unique ,
     primary key (id_post)
 );
 
-create table crew(
+create table airline.crew(
     id_crew int generated always as identity,
     name_crew varchar not null unique ,
     primary key (id_crew)
 );
 
-create table service(
+create table airline.service(
     id_service int generated always as identity,
     name_service varchar not null unique ,
     primary key (id_service)
