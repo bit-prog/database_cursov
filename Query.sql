@@ -10,6 +10,7 @@ create table airline.crew(
     primary key (id_crew)
 );
 
+
 create table airline.service(
     id_service int generated always as identity,
     name_service varchar not null unique ,
