@@ -18,6 +18,7 @@ create table airline.service(
 
 
 
+
 create table airline.airports(
     id_airport int generated always as identity primary key,
     name varchar not null,
